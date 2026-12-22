@@ -27,4 +27,4 @@
 
 对于猫猫的日常及社交账号，请前往 X 查找 @Mimiaomc
 
-<img src="./西安北站.jpg " alt="西安北站" width="100%" />
+<img src="./西安北站.jpg " alt="西安北站" />
